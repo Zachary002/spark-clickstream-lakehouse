@@ -1,0 +1,65 @@
+{
+  "window": {
+    "start": "2026-05-01",
+    "end": "2026-06-29"
+  },
+  "injected_constants": {
+    "channel_checkout_mult": {
+      "organic": 1.05,
+      "paid_search": 1.0,
+      "social": 0.9,
+      "display": 0.72,
+      "email": 1.13
+    },
+    "channel_payment_mult": {
+      "organic": 1.06,
+      "paid_search": 1.0,
+      "social": 0.91,
+      "display": 0.76,
+      "email": 1.15
+    },
+    "funnel_base": {
+      "product": 0.46,
+      "cart": 0.3,
+      "checkout": 0.36,
+      "purchase": 0.7
+    },
+    "device_mults": {
+      "m1": {
+        "mobile": 0.88,
+        "desktop": 1.0,
+        "tablet": 0.95
+      },
+      "m2": {
+        "mobile": 0.85,
+        "desktop": 1.0,
+        "tablet": 0.93
+      }
+    },
+    "weekend_lift": 1.18,
+    "flash": {
+      "date": "2026-06-18",
+      "sessions": 1.9,
+      "funnel": {
+        "product": 1.06,
+        "cart": 1.1,
+        "checkout": 1.45
+      },
+      "discount": 0.88
+    },
+    "dup_rate": 0.018,
+    "late_rate": 0.04,
+    "corrupt_rate": 0.0015,
+    "delivery_delay_rate": 0.12,
+    "delay_churn_mult": 2.3,
+    "delay_engage_mult": 0.6,
+    "base_daily_churn_hazard": 0.0038,
+    "channel_churn_mult": {
+      "organic": 0.9,
+      "paid_search": 1.1,
+      "social": 1.2,
+      "display": 1.6,
+      "email": 0.7
+    }
+  }
+}

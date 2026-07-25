@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "row_accounting",
+      "layer": "bronze\u2192silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "bronze=3,605,262 vs silver+dups+bots=3,605,262",
+      "expectation": "every removed row is attributed to a named cause"
+    },
+    {
+      "name": "event_id_unique",
+      "layer": "silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "rows=2,967,333 distinct=2,967,333",
+      "expectation": "no duplicate event ids"
+    },
+    {
+      "name": "no_null_keys",
+      "layer": "silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "null-key rows=0",
+      "expectation": "0 null-key rows"
+    },
+    {
+      "name": "ts_in_window",
+      "layer": "silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "range=[2026-05-01, 2026-06-29]",
+      "expectation": "min \u2265 2026-05-01"
+    },
+    {
+      "name": "session_gap_rule",
+      "layer": "silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "violations=0",
+      "expectation": "30-min rule holds in both directions"
+    },
+    {
+      "name": "funnel_monotonic",
+      "layer": "gold",
+      "severity": "error",
+      "passed": true,
+      "observed": "non-monotone days=0",
+      "expectation": "0 non-monotone days"
+    },
+    {
+      "name": "gmv_reconciles",
+      "layer": "silver\u2194gold",
+      "severity": "error",
+      "passed": true,
+      "observed": "orders=4,328,210.74 kpis=4,328,210.74",
+      "expectation": "|\u0394| < $0.01"
+    },
+    {
+      "name": "product_fk",
+      "layer": "silver",
+      "severity": "error",
+      "passed": true,
+      "observed": "orphan refs=0",
+      "expectation": "0 orphan product references"
+    },
+    {
+      "name": "cvr_band",
+      "layer": "gold",
+      "severity": "warn",
+      "passed": true,
+      "observed": "cvr=0.0300",
+      "expectation": "0.5% \u2264 CVR \u2264 8%"
+    }
+  ],
+  "seconds": 3.0
+}

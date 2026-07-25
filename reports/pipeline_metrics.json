@@ -1,0 +1,36 @@
+{
+  "bronze": {
+    "rows_raw": 3610647,
+    "rows_bronze": 3605262,
+    "rows_quarantined": 5385,
+    "seconds": 15.0
+  },
+  "silver_events": {
+    "rows_in": 3605262,
+    "dups_removed": 63682,
+    "bot_events_removed": 574247,
+    "rows_out": 2967333,
+    "seconds": 17.5
+  },
+  "silver_sessions": {
+    "rows_out": 856111,
+    "seconds": 4.5
+  },
+  "silver_orders": {
+    "rows_out": 25666,
+    "seconds": 1.8
+  },
+  "gold": {
+    "tables": 8,
+    "seconds": 8.9
+  },
+  "quality": {
+    "failed_errors": 0,
+    "seconds": 3.0
+  },
+  "ml_churn": {
+    "auc_gbt": 0.7593,
+    "auc_lr": 0.7481,
+    "seconds": 104.4
+  }
+}

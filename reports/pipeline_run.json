@@ -1,0 +1,12 @@
+{
+  "stages": {
+    "generate": 55.0,
+    "bronze": 15.0,
+    "silver": 23.8,
+    "gold": 8.9,
+    "quality": 3.0,
+    "ml": 106.0
+  },
+  "scale": "full",
+  "total_s": 211.7
+}

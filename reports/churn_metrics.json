@@ -1,0 +1,127 @@
+{
+  "lr": {
+    "auc_roc": 0.7481,
+    "auc_pr": 0.6455,
+    "best_params": {
+      "regParam": 0.001,
+      "elasticNetParam": 0.5
+    },
+    "coefficients": {
+      "recency_days": 0.5798,
+      "frequency": 0.0,
+      "active_days": -0.7053,
+      "total_events": 0.0,
+      "avg_session_min": 0.0,
+      "mobile_share": 0.0,
+      "n_orders": 0.0004,
+      "monetary": 0.0,
+      "cart_abandon_rate": 0.0,
+      "recent_share": 0.0006,
+      "delivery_delayed": 0.0768,
+      "signup_age_days": 0.0601,
+      "channel_organic": -0.0336,
+      "channel_paid_search": 0.0,
+      "channel_social": 0.0,
+      "channel_display": 0.0384
+    }
+  },
+  "gbt": {
+    "auc_roc": 0.7593,
+    "auc_pr": 0.6633,
+    "importances": {
+      "recency_days": 0.3607,
+      "frequency": 0.234,
+      "active_days": 0.0576,
+      "total_events": 0.057,
+      "avg_session_min": 0.055,
+      "mobile_share": 0.0154,
+      "n_orders": 0.0066,
+      "monetary": 0.0194,
+      "cart_abandon_rate": 0.0086,
+      "recent_share": 0.0211,
+      "delivery_delayed": 0.0226,
+      "signup_age_days": 0.0911,
+      "channel_organic": 0.0107,
+      "channel_paid_search": 0.0047,
+      "channel_social": 0.0061,
+      "channel_display": 0.0138
+    }
+  },
+  "base_churn_rate": 0.3977,
+  "feature_end": "2026-06-14",
+  "n_train": 104537,
+  "n_test": 25903,
+  "lift_by_decile": [
+    {
+      "decile": 1,
+      "users": 2591,
+      "churn_rate": 0.781551524507912,
+      "churners": 2025,
+      "lift": 1.965
+    },
+    {
+      "decile": 2,
+      "users": 2591,
+      "churn_rate": 0.6414511771516789,
+      "churners": 1662,
+      "lift": 1.613
+    },
+    {
+      "decile": 3,
+      "users": 2591,
+      "churn_rate": 0.5638749517560787,
+      "churners": 1461,
+      "lift": 1.418
+    },
+    {
+      "decile": 4,
+      "users": 2590,
+      "churn_rate": 0.47644787644787645,
+      "churners": 1234,
+      "lift": 1.198
+    },
+    {
+      "decile": 5,
+      "users": 2590,
+      "churn_rate": 0.42084942084942084,
+      "churners": 1090,
+      "lift": 1.058
+    },
+    {
+      "decile": 6,
+      "users": 2590,
+      "churn_rate": 0.36023166023166026,
+      "churners": 933,
+      "lift": 0.906
+    },
+    {
+      "decile": 7,
+      "users": 2590,
+      "churn_rate": 0.3030888030888031,
+      "churners": 785,
+      "lift": 0.762
+    },
+    {
+      "decile": 8,
+      "users": 2590,
+      "churn_rate": 0.23011583011583012,
+      "churners": 596,
+      "lift": 0.579
+    },
+    {
+      "decile": 9,
+      "users": 2590,
+      "churn_rate": 0.14942084942084943,
+      "churners": 387,
+      "lift": 0.376
+    },
+    {
+      "decile": 10,
+      "users": 2590,
+      "churn_rate": 0.04942084942084942,
+      "churners": 128,
+      "lift": 0.124
+    }
+  ],
+  "seconds": 104.4
+}
