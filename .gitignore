@@ -1,0 +1,17 @@
+# 环境与缓存 / envs & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+
+# 数据湖本体不进 git（由生成器一键重建）/ the lake itself is reproducible, not committed
+data/
+
+# Spark 本地运行残留 / local Spark litter
+derby.log
+metastore_db/
+spark-warehouse/
+*.crc

@@ -1,0 +1,18 @@
+# 核心引擎 / core engine —— 版本精确锁定, Delta 与 Spark 主版本必须匹配
+pyspark==4.1.1
+delta-spark==4.3.1
+
+# 数据与可视化 / data & viz
+pandas>=2.2
+numpy>=2.0
+pyarrow>=17.0
+matplotlib>=3.9
+seaborn>=0.13
+
+# notebook 工具链 / notebook toolchain
+jupyter
+jupytext
+ipykernel
+
+# 测试 / testing
+pytest>=8.0
